@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast | Weather App</title>
+</head>
+<body style="font-family: Arial, sans-serif; background-color: #f0f2f5; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0;">
+
+    <main style="background: white; padding: 2rem; border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); width: 100%; max-width: 400px; text-align: center;">
+        
+        <header>
+            <h1 style="color: #3498db;">SkyCast</h1>
+            <p>Check the weather anywhere</p>
+        </header>
+
+        <section id="search-box">
+            <form action="#" style="display: flex; gap: 10px; margin-bottom: 20px;">
+                <input type="text" placeholder="Enter city name..." required 
+                    style="flex: 1; padding: 10px; border: 1px solid #ddd; border-radius: 5px; outline: none;">
+                <button type="submit" style="padding: 10px 20px; background: #3498db; color: white; border: none; border-radius: 5px; cursor: pointer;">
+                    Search
+                </button>
+            </form>
+        </section>
+
+        <section id="weather-info">
+            <div style="margin-bottom: 20px;">
+                <img src="images/sunny.png" alt="Sunny weather icon" width="100">
+                <h2 style="font-size: 3rem; margin: 10px 0;">28°C</h2>
+                <h3 style="color: #7f8c8d; margin: 0;">New York, US</h3>
+            </div>
+
+            <table style="width: 100%; border-top: 1px solid #eee; padding-top: 20px; margin-top: 20px;">
+                <tr>
+                    <td style="padding: 10px; text-align: left;">
+                        <strong>Humidity:</strong> 45%
+                    </td>
+                    <td style="padding: 10px; text-align: right;">
+                        <strong>Wind:</strong> 12 km/h
+                    </td>
+                </tr>
+                <tr>
+                    <td style="padding: 10px; text-align: left;">
+                        <strong>High:</strong> 31°C
+                    </td>
+                    <td style="padding: 10px; text-align: right;">
+                        <strong>Low:</strong> 22°C
+                    </td>
+                </tr>
+            </table>
+        </section>
+
+    </main>
+
+</body>
+</html>
